@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Sunday Argus — 29 November 2026</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html,body { width:1024px; height:1024px; }
+  body {
+    background:#f3eee3; color:#17130e;
+    font-family:'Liberation Serif', Georgia, 'DejaVu Serif', serif;
+    padding:17px 34px 6px 34px;
+    display:flex; flex-direction:column; overflow:hidden;
+  }
+  .hr { border-top:1px solid #17130e; }
+  .hair { border-top:1px solid rgba(23,19,14,.4); }
+  .thickred { border-top:3px solid #b31b1b; }
+
+  /* rail */
+  .rail { display:flex; justify-content:space-between; align-items:baseline;
+    font-family:'Liberation Sans',sans-serif; font-size:8.2px; letter-spacing:.18em;
+    text-transform:uppercase; color:#4a4238; padding-bottom:6px; }
+  .rail b { color:#17130e; font-weight:700; }
+
+  /* masthead */
+  .mast { text-align:center; padding:4px 0 6px; }
+  .mast h1 { font-size:54px; line-height:1; letter-spacing:.004em; font-weight:400; }
+  .mast .kicker { font-family:'Liberation Sans',sans-serif; font-size:8px;
+    letter-spacing:.33em; text-transform:uppercase; color:#5a5145; margin-top:6px; }
+
+  /* dateline */
+  .dl { display:flex; align-items:flex-end; padding:6px 0 8px; }
+  .dl .dow { font-family:'Liberation Sans',sans-serif; font-size:9.6px; letter-spacing:.3em;
+    text-transform:uppercase; padding-bottom:14px; padding-right:13px; }
+  .dl .big { font-size:80px; line-height:.72; letter-spacing:-.02em; }
+  .dl .mon { padding-left:13px; padding-bottom:5px; }
+  .dl .mon .m1 { font-family:'Liberation Sans',sans-serif; font-size:21px; letter-spacing:.13em;
+    text-transform:uppercase; font-weight:700; display:block; }
+  .dl .mon .m2 { font-family:'Liberation Sans',sans-serif; font-size:8px; letter-spacing:.19em;
+    text-transform:uppercase; color:#4a4238; display:block; margin-top:5px; }
+  .figs { margin-left:auto; display:flex; align-items:flex-end; }
+  .fig { padding:0 16px; border-left:1px solid rgba(23,19,14,.32); }
+  .fig:last-child { padding-right:0; }
+  .fig b { display:block; font-size:25px; line-height:1; letter-spacing:-.01em; }
+  .fig span { display:block; font-family:'Liberation Sans',sans-serif; font-size:7.4px;
+    letter-spacing:.08em; text-transform:uppercase; color:#4a4238; margin-top:5px;
+    max-width:104px; line-height:1.34; }
+
+  /* lead */
+  .lead { display:flex; gap:20px; padding:9px 0 8px; }
+  .leadL { flex:1 1 auto; }
+  .slug { font-family:'Liberation Sans',sans-serif; font-size:8.4px; letter-spacing:.2em;
+    text-transform:uppercase; color:#b31b1b; font-weight:700; padding-bottom:7px; }
+  .lead h2 { font-size:43px; line-height:1.01; letter-spacing:-.016em; font-weight:400; }
+  .lead .dek { font-size:15px; line-height:1.3; color:#2b241b; margin-top:7px; }
+  .lead .body { display:flex; gap:18px; margin-top:10px; font-size:10.8px; line-height:1.45;
+    color:#241f18; }
+  .lead .body p { flex:1; }
+  .lead .body .place { font-family:'Liberation Sans',sans-serif; font-size:8.6px;
+    letter-spacing:.14em; text-transform:uppercase; font-weight:700; }
+  .leadR { width:230px; flex:0 0 230px; border-left:1px solid rgba(23,19,14,.32); padding-left:18px; }
+  .leadR .cap { font-family:'Liberation Sans',sans-serif; font-size:7.6px; letter-spacing:.12em;
+    text-transform:uppercase; color:#4a4238; margin-top:7px; line-height:1.42; }
+  .leadR .note { font-size:9.4px; line-height:1.42; margin-top:9px; color:#332c23;
+    border-top:1px solid rgba(23,19,14,.28); padding-top:7px; }
+
+  /* grid */
+  .gridwrap { flex:1 1 auto; min-height:0; display:grid; grid-template-columns:1fr 1fr 1fr;
+    grid-template-rows:1fr 1fr; border-top:1px solid #17130e; }
+  .cell { padding:11px 16px 10px; border-left:1px solid rgba(23,19,14,.32);
+          display:flex; flex-direction:column; overflow:hidden; }
+  .cell.c1, .cell.c4 { border-left:none; padding-left:0; }
+  .cell.c3, .cell.c6 { padding-right:0; }
+  .cell.c4, .cell.c5, .cell.c6 { border-top:1px solid rgba(23,19,14,.4); }
+  .chead { display:flex; align-items:center; gap:8px; padding-bottom:7px; }
+  .chead .n { font-family:'Liberation Sans',sans-serif; font-size:8.6px; font-weight:700;
+    background:#17130e; color:#f3eee3; width:15px; height:15px; text-align:center;
+    line-height:15px; flex:0 0 15px; }
+  .chead .tag { font-family:'Liberation Sans',sans-serif; font-size:7.8px; letter-spacing:.16em;
+    text-transform:uppercase; color:#b31b1b; font-weight:700; }
+  .cell h3 { font-size:20px; line-height:1.07; font-weight:400; letter-spacing:-.008em; }
+  .cell .d { font-size:10.2px; line-height:1.44; color:#2e271e; margin-top:8px; }
+  .cell .d2 { font-size:9.2px; line-height:1.46; color:#4d4438; margin-top:7px; }
+  .cell .d2 b { color:#17130e; font-weight:400; }
+  .cell .stat { margin-top:auto; padding-top:8px; display:flex; align-items:baseline; gap:9px;
+    border-top:1px solid rgba(23,19,14,.3); }
+  .cell .stat b { font-size:21px; line-height:1; letter-spacing:-.012em; }
+  .cell .stat span { font-family:'Liberation Sans',sans-serif; font-size:7.2px;
+    letter-spacing:.09em; text-transform:uppercase; color:#4a4238; line-height:1.34; }
+  .cell .pic { margin-left:auto; }
+
+  /* briefs */
+  .briefs { flex:0 0 auto; }
+  .bhead { font-family:'Liberation Sans',sans-serif; font-size:8.2px; letter-spacing:.22em;
+    text-transform:uppercase; padding:6px 0 4px; }
+  .bgrid { display:grid; grid-template-columns:1fr 1fr 1fr; column-gap:20px; }
+  .b { display:flex; gap:9px; padding-bottom:4px; }
+  .b .loc { font-family:'Liberation Sans',sans-serif; font-size:7.2px; letter-spacing:.13em;
+    text-transform:uppercase; color:#b31b1b; font-weight:700; width:56px; flex:0 0 56px;
+    padding-top:3px; line-height:1.26; }
+  .b .tx { font-size:9.2px; line-height:1.29; color:#241f18; }
+
+  /* foot */
+  .foot { border-top:1px solid #17130e; padding-top:4px; margin-top:2px;
+    display:flex; justify-content:space-between;
+    font-family:'Liberation Sans',sans-serif; font-size:7px; letter-spacing:.15em;
+    text-transform:uppercase; color:#4a4238; }
+</style>
+</head>
+<body>
+
+<div class="rail">
+  <span><b>The Sunday Argus</b> · world affairs</span>
+  <span>one page · one day · one pen</span>
+  <span>compiled <b>29.11.2026</b> · 20:00 gmt</span>
+</div>
+
+<div class="hr"></div>
+
+<div class="mast">
+  <h1>The Sunday Argus</h1>
+  <div class="kicker">politics &nbsp;·&nbsp; war &nbsp;·&nbsp; markets &nbsp;·&nbsp; science &nbsp;·&nbsp; sport</div>
+</div>
+<div class="thickred"></div>
+
+<div class="dl">
+  <span class="dow">Sunday</span>
+  <span class="big">29</span>
+  <div class="mon">
+    <span class="m1">November 2026</span>
+    <span class="m2">Day 333 · 32 days to the year's end</span>
+  </div>
+  <div class="figs">
+    <div class="fig"><b>38.6m</b><span>voters called to Spain's snap election</span></div>
+    <div class="fig"><b>1,017</b><span>drones Russia says it downed in a night</span></div>
+    <div class="fig"><b>$13.1bn</b><span>US online spend on Black Friday</span></div>
+    <div class="fig"><b>11,955</b><span>Ebola cases in DR Congo</span></div>
+  </div>
+</div>
+
+<div class="hr"></div>
+
+<!-- ═══ LEAD ═══ -->
+<div class="lead">
+  <div class="leadL">
+    <div class="slug">Europe · Madrid</div>
+    <h2>Spain votes, with the far right<br>at the door of power</h2>
+    <div class="dek">Thirty-eight million Spaniards went to the polls in a snap election that
+      could put Vox in cabinet for the first time since Franco — and set the tempo for Europe's
+      election year.</div>
+    <div class="body">
+      <p>Polling stations opened at nine for an election Pedro Sánchez called after the right tore
+      up his housing package. All 350 seats in the Congress of Deputies and 209 of the 267 in the
+      Senate are being contested; polls close at eight, with a result expected overnight.</p>
+      <p>Surveys put Alberto Núñez Feijóo's People's Party first but short of a majority, and
+      dependent on Santiago Abascal's Vox, polling near a fifth of the vote. A Socialist recovery
+      would still need the fractured left to hold together.</p>
+    </div>
+  </div>
+  <div class="leadR">
+    <svg width="200" height="126" viewBox="0 0 200 126" fill="none">
+      <!-- ballot, drawn first so the box can swallow its foot -->
+      <rect x="62" y="0" width="76" height="80" fill="#f3eee3" stroke="#17130e" stroke-width="2.4"/>
+      <path d="M76 16 h48 M76 26 h30" stroke="#5a5145" stroke-width="1.8"/>
+      <path d="M76 44 l9 9 15-17" stroke="#b31b1b" stroke-width="3.6"/>
+      <!-- box lid -->
+      <rect x="4" y="60" width="192" height="12" fill="#f3eee3" stroke="#17130e" stroke-width="2.6"/>
+      <!-- slot -->
+      <rect x="80" y="64" width="40" height="4" fill="#b31b1b"/>
+      <!-- box front -->
+      <rect x="4" y="72" width="192" height="50" fill="#f3eee3" stroke="#17130e" stroke-width="2.6"/>
+      <path d="M26 92 h58 M26 100 h38" stroke="#8a8073" stroke-width="1.8"/>
+      <path d="M142 88 v22 M150 88 v22 M158 88 v22 M134 108 L166 84" stroke="#8a8073" stroke-width="1.8"/>
+    </svg>
+    <div class="cap">A ballot, and 350 seats to fill —<br>with no obvious majority in sight</div>
+    <div class="note">Vox in cabinet would be a first since 1975. Turnout is the number to watch:
+      the Socialists need the left to turn up, and the left is tired.</div>
+  </div>
+</div>
+
+<!-- ═══ GRID ═══ -->
+<div class="gridwrap">
+  <div class="cell c1">
+    <div class="chead"><span class="n">1</span><span class="tag">Middle East</span>
+      <svg class="pic" width="66" height="30" viewBox="0 0 66 30" fill="none" stroke="#17130e" stroke-width="1.7">
+        <path d="M2 27 h62" stroke="#5a5145" stroke-width="1.2"/>
+        <path d="M35 27 V13 M35 13 l-5 6 M35 13 l5 6"/>
+        <path d="M9 23 a26 26 0 0 1 52 0" stroke-dasharray="3 3" stroke="#b31b1b"/>
+        <circle cx="55" cy="9" r="3" stroke="#b31b1b"/>
+      </svg>
+    </div>
+    <h3>Missiles over Riyadh, and a port in flames</h3>
+    <div class="d">Saudi air defences broke up Houthi ballistic missiles aimed at the capital and
+      the Eastern Province. The coalition said it hit a launcher in Saada, then struck Ras Isa
+      port in Hodeida seventeen minutes after warning the crews to leave.</div>
+    <div class="d2">Houthi media counted eleven dead, children among them, in Sanaa. Kuwait
+      summoned Iran's ambassador over a drone attack that killed two Italian technicians;
+      Washington's blockade of Iranian ports is still in force.</div>
+    <div class="stat"><b>11</b><span>dead in Sanaa, per Houthi media<br>missiles intercepted over Riyadh and the east</span></div>
+  </div>
+
+  <div class="cell c2">
+    <div class="chead"><span class="n">2</span><span class="tag">Europe · Ukraine</span>
+      <svg class="pic" width="56" height="30" viewBox="0 0 56 30" fill="none" stroke="#17130e" stroke-width="1.7">
+        <rect x="20" y="12" width="16" height="7" rx="1"/>
+        <path d="M20 13 L9 5 M36 13 L47 5 M20 18 L9 26 M36 18 L47 26"/>
+        <circle cx="9" cy="5" r="4"/><circle cx="47" cy="5" r="4"/>
+        <circle cx="9" cy="26" r="4"/><circle cx="47" cy="26" r="4"/>
+      </svg>
+    </div>
+    <h3>Another thousand drones, in both directions</h3>
+    <div class="d">Russian strikes killed at least three people overnight and wounded more than a
+      dozen. Ukraine's air force said 140 drones came at it and 101 were downed; a 14-year-old was
+      pulled alive from rubble in Zaporizhzhia, her mother killed beside her.</div>
+    <div class="d2">Moscow's defence ministry said it intercepted 1,017 Ukrainian drones over 19
+      regions and Crimea — the second straight night above a thousand.</div>
+    <div class="stat"><b>1,017</b><span>drones downed in a single night<br>over 19 regions and Crimea</span></div>
+  </div>
+
+  <div class="cell c3">
+    <div class="chead"><span class="n">3</span><span class="tag">Asia-Pacific</span>
+      <svg class="pic" width="58" height="32" viewBox="0 0 58 32" fill="none" stroke="#17130e" stroke-width="1.7">
+        <path d="M10 30 L16 13 h10 L32 30 Z"/>
+        <path d="M14 13 a7 7 0 0 1 14 0"/>
+        <path d="M21 3 v4" stroke="#b31b1b"/>
+        <circle cx="45" cy="17" r="2.4" fill="#b31b1b" stroke="none"/>
+        <circle cx="45" cy="17" r="8" stroke="#b31b1b" stroke-dasharray="2 3"/>
+      </svg>
+    </div>
+    <h3>Taiwan votes nuclear back into the argument</h3>
+    <div class="d">The KMT took 11 of 22 counties and cities to the DPP's 10, up from five, with one
+      independent. The KMT held Taipei, New Taipei and Taoyuan, the richest ground on the island.</div>
+    <div class="d2">A parallel referendum scrapped the "nuclear-free homeland" policy with 62% of
+      the vote — a mandate to reconsider reactors for chips and AI load. Beijing said
+      reunification "cannot be stopped".</div>
+    <div class="stat"><b>7.43m</b><span>yes votes to 4.56m no<br>on restarting the nuclear argument</span></div>
+  </div>
+
+  <div class="cell c4">
+    <div class="chead"><span class="n">4</span><span class="tag">Americas · Retail</span>
+      <svg class="pic" width="50" height="32" viewBox="0 0 50 32" fill="none" stroke="#17130e" stroke-width="1.7">
+        <path d="M11 11 h22 l-2 19 H13 Z"/>
+        <path d="M17 11 V7 a5 5 0 0 1 10 0 v4"/>
+        <path d="M40 6 v20 M40 6 l-5 5 M40 26 l-5-5" stroke="#b31b1b"/>
+      </svg>
+    </div>
+    <h3>Black Friday sets a record: $13.1bn online</h3>
+    <div class="d">Adobe counted an 11% rise on last year, above its own forecast, as discounts
+      pulled spending forward into a single day. Mastercard put total US retail up 5.8% and
+      e-commerce up 13.4%.</div>
+    <div class="d2">In-store spending rose 3.8%. Electronics and software led the categories.
+      Adobe had forecast $12.9bn for the day; the day beat it.</div>
+    <div class="stat"><b>$13.1bn</b><span>spent online in one day<br>+11% on Black Friday 2025</span></div>
+  </div>
+
+  <div class="cell c5">
+    <div class="chead"><span class="n">5</span><span class="tag">Africa · DR Congo</span>
+      <svg class="pic" width="48" height="32" viewBox="0 0 48 32" fill="none" stroke="#17130e" stroke-width="1.7">
+        <circle cx="24" cy="16" r="7"/>
+        <path d="M24 3 v6 M24 23 v6 M11 16 h6 M31 16 h6
+                 M15 7 l4 4 M33 7 l-4 4 M15 25 l4-4 M33 25 l-4-4"/>
+        <path d="M21 15 a2 2 0 0 1 2-2 M27 17 a2 2 0 0 1-2 2" stroke="#b31b1b"/>
+      </svg>
+    </div>
+    <h3>Ebola passes 11,900 cases, and still climbing</h3>
+    <div class="d">The Bundibugyo outbreak is the second-largest on record and the fastest to a
+      thousand cases. There is no licensed vaccine for this strain.</div>
+    <div class="d2">Uganda has begun Africa's first mRNA trial against Bundibugyo. Canada has
+      barred entry to residents of Congo, Uganda and South Sudan until February.</div>
+    <div class="stat"><b>5,867</b><span>deaths recorded in Congo<br>from 11,955 confirmed cases</span></div>
+  </div>
+
+  <div class="cell c6">
+    <div class="chead"><span class="n">6</span><span class="tag">Science · Orbit</span>
+      <svg class="pic" width="54" height="32" viewBox="0 0 54 32" fill="none" stroke="#17130e" stroke-width="1.7">
+        <path d="M27 2 c5 6 6 13 4 21 h-8 c-2-8-1-15 4-21 Z"/>
+        <path d="M23 16 l-7 6 v5 l7-3 M31 16 l7 6 v5 l-7-3"/>
+        <path d="M27 23 v6" stroke="#b31b1b"/>
+        <path d="M27 29 c-2 0-3 1-3 3 M27 29 c2 0 3 1 3 3" stroke="#b31b1b"/>
+      </svg>
+    </div>
+    <h3>A last Cygnus freighter, and a garden for Mars</h3>
+    <div class="d">A Falcon 9 lifted Northrop Grumman's Cygnus XL toward the station with 11,000 lb
+      of cargo, among it Ohalo III, a closed-loop plant chamber built to grow food for Moon and
+      Mars crews.</div>
+    <div class="d2">Lift-off was 10:47 EST. The booster came home to Cape Canaveral. China flew a
+      Long March 6C from Taiyuan the same day, with four satellites aboard.</div>
+    <div class="stat"><b>11,000 lb</b><span>of cargo bound for the ISS<br>aboard the Cygnus XL freighter</span></div>
+  </div>
+</div>
+
+<!-- ═══ BRIEFS ═══ -->
+<div class="hr"></div>
+<div class="bhead">Also on Sunday</div>
+<div class="bgrid">
+  <div>
+    <div class="b"><span class="loc">Melbourne</span><span class="tx">Labor's twelve years in
+      Victoria end in a landslide; Jess Wilson, 36, becomes premier with at least 49 of 88 seats.</span></div>
+    <div class="b"><span class="loc">Kabul</span><span class="tx">A blast beside a school killed
+      seven students, officials said.</span></div>
+  </div>
+  <div>
+    <div class="b"><span class="loc">Berlin</span><span class="tx">The Bundestag passed a record
+      €556bn budget for 2027, with defence near €139bn and €210bn of new borrowing.</span></div>
+    <div class="b"><span class="loc">Lima</span><span class="tx">Eight soldiers died when an army
+      helicopter went down in the VRAEM coca valleys; the pilot survived.</span></div>
+  </div>
+  <div>
+    <div class="b"><span class="loc">The Hague</span><span class="tx">Rodrigo Duterte's trial for
+      crimes against humanity opens on Monday at the ICC.</span></div>
+    <div class="b"><span class="loc">Lusail</span><span class="tx">George Russell took Qatar GP
+      pole; the race runs after this page went to press.</span></div>
+  </div>
+</div>
+
+<div class="foot">
+  <span>reuters · ap · afp · focus taiwan · euronews · adobe · mastercard · cdc</span>
+  <span>the sunday argus · page one of one · 29.xi.2026</span>
+</div>
+
+</body>
+</html>
