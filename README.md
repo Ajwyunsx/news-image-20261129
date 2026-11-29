@@ -19,7 +19,7 @@ the *Financial Times* and *The Economist* front pages, and rendered once to
 
 | | Region | Story |
 |---|---|---|
-| Lead | Europe | Spain votes in a snap general election called after the right blocked Sánchez's housing package; 38.6m eligible, all 350 congress seats in play, Vox polling near a fifth. |
+| Lead | Europe | Spain votes in a snap general election called after the right blocked Sánchez's housing package; 38.7m eligible, all 350 Congress seats and 209 of 267 Senate seats in play, Vox polling near a fifth. |
 | 1 | Middle East | Saudi air defences break up Houthi ballistic missiles aimed at Riyadh and the Eastern Province; the coalition strikes a launcher in Saada and Ras Isa port; Houthi media count 11 dead in Sanaa. |
 | 2 | Europe | Russian strikes kill at least three across Ukraine, 140 drones launched and 101 downed; Moscow says it intercepted 1,017 Ukrainian drones over 19 regions and Crimea. |
 | 3 | Asia-Pacific | Taiwan's nine-in-one local elections: KMT 11 counties and cities to the DPP's 10, and a referendum scraps the "nuclear-free homeland" policy with 62% of the vote. |
@@ -27,11 +27,11 @@ the *Financial Times* and *The Economist* front pages, and rendered once to
 | 5 | Africa | DR Congo's Bundibugyo Ebola outbreak passes 11,955 cases and 5,867 deaths; Uganda begins Africa's first mRNA trial against the strain; Canada extends its entry ban. |
 | 6 | Science | A Falcon 9 lifts Northrop Grumman's Cygnus XL to the ISS with 11,000 lb of cargo, including the Ohalo III plant chamber; China flies a Long March 6C from Taiyuan. |
 
-Six regions and six domains. The foot of the page carries six shorter briefs:
-Victoria's Labor government ends after twelve years, a blast at a Kabul school
-kills seven students, the Bundestag passes a record €556bn budget, eight
-Peruvian soldiers die in a helicopter crash, Duterte's ICC trial opens, and
-George Russell takes Qatar GP pole.
+Five regions and six domains. The foot of the page carries six shorter briefs:
+Victoria's Labor government ends after twelve years; OPEC+ agrees in principle to
+hold quotas flat through Q1 2027; the Bundestag passes a record €556bn budget;
+Myanmar airstrikes on a wedding party and a Rakhine market kill 50; Duterte's
+ICC trial opens on Monday; Mercedes lock out the Qatar GP front row.
 
 ## Run it
 

@@ -2,7 +2,7 @@
 
 Date check: 29 November 2026 falls on a **Sunday** (the brief's "Saturday" is a typo;
 Reuters/Al Jazeera/Euronews datelines all read "Sunday, November 29, 2026").
-Calendar day 334 of 2026.
+Calendar day 333 of 2026 (32 days to the year's end).
 
 ## Lead
 
@@ -61,15 +61,22 @@ AA (29 Nov), NYT (29 Nov), KTLA/AP (29 Nov).
 - **Melbourne** — Victorian Labor's 12-year government ends in a landslide; Liberal leader Jess
   Wilson, 36, becomes premier (≥49 of 88 seats); outgoing premier Ben Carroll lost his own seat.
   (ABC/Reuters/Al Jazeera, 28–29 Nov)
-- **Kabul** — A blast beside a school killed seven students. (Reuters/AP/Pajhwok, 28–29 Nov)
-- **Lima** — Eight soldiers died when a Peruvian army helicopter crashed in the VRAEM; the pilot
-  was the only survivor. (AP/AA, 29 Nov)
+- **Vienna** — OPEC+ reached agreement in principle to keep production quotas flat through the
+  first quarter of 2027, two delegates said; ratification due at online meetings later on Sunday.
+  (Bloomberg/Investing.com, 29 Nov 09:43 GMT)
+- **Moe Bye / Mrauk-U** — Myanmar military airstrikes on a wedding party near the Shan–Kayah
+  border and on a market in Rakhine killed 50 and wounded more than 90, residents said; the
+  ICJ had ruled on genocide against the Rohingya days earlier. (Reuters via Business Recorder,
+  AFP, Guardian, 28–29 Nov)
 - **Berlin** — Bundestag passed a record €556bn 2027 budget; defence ~€139bn incl. special fund;
   new borrowing €210.4bn, second-highest since 1949. (Euronews/DW/AFP, 27–28 Nov)
 - **The Hague** — Rodrigo Duterte's ICC trial on crimes against humanity opens Monday. (AP/ToI, 29 Nov)
-- **Lusail** — George Russell took Qatar GP pole ahead of champion-elect Kimi Antonelli; race
-  starts 19:00 local, after this edition went to press. (Motorsport.com/F1, 28 Nov)
+- **Lusail** — Mercedes locked out the Qatar GP front row, George Russell on pole ahead of
+  newly crowned champion Kimi Antonelli, at the penultimate round. Race 19:00 local / 16:00 GMT.
+  (Sky Sports/F1, 28 Nov)
 
 ## Deliberately omitted
 
 Qatar GP result, Spain's result, and any US midterm follow-ups — all unresolved at press time.
+A Kabul school blast (seven students) and a Peruvian helicopter crash (eight soldiers) were
+researched and then dropped for the OPEC+ and Myanmar items, which carry more consequence.
